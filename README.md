@@ -1,2 +1,5 @@
-# familymap
-FamilyMap for iPhone • Navigation, family location sharing, support and privacy
+# FamilyMap
+
+[FamilyMap for iPhone](https://enes-sakut.github.io/familymap/)
+
+Product information, support, privacy and terms.
